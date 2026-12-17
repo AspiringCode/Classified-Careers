@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Main Game/Main_Menu.unity
+    guid: 10ad7247ea59b4162a854cec89a36e1f
+  - enabled: 1
+    path: Assets/Main Game/Controls.unity
+    guid: c233d4e1e9b3c4e13b49c672f47cd8fd
+  - enabled: 1
+    path: Assets/Main Game/Introduction.unity
+    guid: 1ea4317b87c9244288dfa0cee6346e0f
+  - enabled: 1
+    path: Assets/Main Game/Booting.unity
+    guid: 6eafa78b9c1f94aa4a18aee6e3ea5f93
+  - enabled: 1
+    path: Assets/Main Game/First_Meeting.unity
+    guid: b80dc180469414609a8e6c0a73999c65
+  - enabled: 1
+    path: Assets/Main Game/Mission_Select.unity
+    guid: 155fd3a49601a4c2993223442fdf1c48
+  - enabled: 1
+    path: Assets/Main Game/Configuration.unity
+    guid: 05bc55e8d5d4542baa08f0ed0638af2c
+  - enabled: 1
+    path: Assets/Drone Mission/Scenes/Mission 2.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Main Game/ResultsSceneTwo.unity
+    guid: d58d894af44a24b72b3782408bf17f69
+  - enabled: 1
+    path: Assets/Main Game/Mission1.unity
+    guid: 380bcce47e8bc411e99e06aa63cb041e
+  - enabled: 1
+    path: Assets/Main Game/ResultsScene.unity
+    guid: 21e6d5ef2ccfc41d4a1a6b3e61679e5d
+  - enabled: 1
+    path: Assets/Main Game/D1.unity
+    guid: 929c2a4f891904d2c9a9ccb926a20d8a
+  - enabled: 1
+    path: Assets/Main Game/MissionSelect.unity
+    guid: cd23f04d878c7487e87dcbf238f02563
+  - enabled: 1
+    path: Assets/Main Game/Configuration.unity
+    guid: 05bc55e8d5d4542baa08f0ed0638af2c
+  - enabled: 1
+    path: Assets/Main Game/D2.unity
+    guid: 2c2f8d8c386004f45b45e4c29080c70b
+  - enabled: 1
+    path: Assets/Main Game/D3.unity
+    guid: d330f6da0c5e04bd38d24e26ed1bacb5
+  - enabled: 1
+    path: Assets/Main Game/EndingOne.unity
+    guid: e580d094f68d84f7a8a4ec5b8447b18e
+  - enabled: 1
+    path: Assets/Main Game/EndingTwo.unity
+    guid: 4d4aee3dcb1d14eb88feab1c53633853
+  - enabled: 1
+    path: Assets/Main Game/EndingThree.unity
+    guid: f76cb59e0264445ba8250b04f2c5a6f5
+  - enabled: 1
+    path: Assets/Main Game/EndingFour.unity
+    guid: 32335b0220ce34d4bb0f2a0260959c55
+  - enabled: 1
+    path: Assets/Main Game/D5.unity
+    guid: d444b507aaee84714896e89f9ddd9c7a
+  - enabled: 1
+    path: Assets/Main Game/EndingFive.unity
+    guid: 88aef85275c3f485caa5d2a0c2f8c23d
+  - enabled: 1
+    path: Assets/Main Game/EndingSix.unity
+    guid: 3786d30f97e0141d4a453be97518c5ed
+  - enabled: 1
+    path: Assets/Main Game/EndingSeven.unity
+    guid: 77272be2bbd5747e492450832fb5a479
+  - enabled: 1
+    path: Assets/Main Game/EndingEight.unity
+    guid: 3cb180f8ef6954249b6cb1ca6a7b1c1c
+  - enabled: 1
+    path: Assets/Main Game/EndingNine.unity
+    guid: 5b1429aed3bb04534a2815568c402583
+  - enabled: 1
+    path: Assets/Main Game/EndingTen.unity
+    guid: 596d44c5ecba94c23982a15b061bbd84
+  - enabled: 1
+    path: Assets/Main Game/D4.unity
+    guid: bbfad3bc13e294c0e834336fbb653e9b
+  - enabled: 1
+    path: Assets/Main Game/D6.unity
+    guid: f14c43c2e8afc4f13a30607418890596
+  - enabled: 1
+    path: Assets/Main Game/DifficultyOne.unity
+    guid: 191fe4173dec24191b0d4f5762b5f53a
+  - enabled: 1
+    path: Assets/Mission1Hard.unity
+    guid: 44e61160b5b9547ca801a4b02c58b639
+  - enabled: 1
+    path: Assets/Main Game/DifficultyTwo.unity
+    guid: 61a6e1b472bc246b3b3bdffefbdd6ce3
+  - enabled: 1
+    path: Assets/Drone Mission/Scenes/Mission2Hard.unity
+    guid: 32a13c4d625fe4be5a5212e0426b7911
+  - enabled: 1
+    path: Assets/Main Game/ScoreScreen.unity
+    guid: 7c5371998fa63440cbb455193e75eec6
+  - enabled: 1
+    path: Assets/Main Game/Final Screen.unity
+    guid: c846e514a8547eb4e8b9a65373a05369
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: 9e7be553448fa2546aea5752021cbcf7, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
